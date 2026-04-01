@@ -21,5 +21,11 @@ tsconfig.tsbuildinfo
 .idea
 **/.turbo
 
+# Claude Code local settings
+.claude/
+
+# Serena (MCP tool) local files
+.serena/
+
 # compiled
 **/tailwind-output.css
